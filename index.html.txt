@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLam AI | Seguridad y Salud en el Trabajo con IA en Colombia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #0f172a;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --border: #e2e8f0;
+            --radius: 8px;
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--text-main); background-color: var(--white); line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+        
+        /* Botones */
+        .btn { display: inline-flex; align-items: center; padding: 12px 24px; border-radius: var(--radius); font-weight: 600; text-decoration: none; transition: all 0.2s; cursor: pointer; border: none; }
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); }
+        .btn-secondary { background: var(--white); color: var(--secondary); border: 1px solid var(--border); margin-left: 1rem; }
+
+        header { padding: 20px 0; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: rgba(255,255,255,0.8); backdrop-filter: blur(10px); z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.4rem; font-weight: 800; color: var(--secondary); display: flex; align-items: center; gap: 8px; }
+
+        .hero { text-align: center; padding: 100px 0 60px; background: radial-gradient(circle at top right, #eff6ff, transparent); }
+        .hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 1.5rem; color: var(--secondary); }
+        .hero p { font-size: 1.2rem; color: var(--text-muted); max-width: 700px; margin: 0 auto 2.5rem; }
+
+        /* Mockup */
+        .dashboard-mockup { background: #fff; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow); height: 350px; display: grid; grid-template-columns: 180px 1fr; overflow: hidden; margin-top: 3rem; }
+        .sidebar { background: #f1f5f9; padding: 20px; border-right: 1px solid var(--border); }
+        .main-content { padding: 30px; text-align: left; }
+        .bar-chart { display: flex; align-items: flex-end; gap: 8px; height: 150px; margin-top: 20px; }
+        .bar { flex: 1; background: var(--primary); border-radius: 4px 4px 0 0; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .card { padding: 2rem; border: 1px solid var(--border); border-radius: 12px; background: var(--white); }
+        
+        .cta-box { background: var(--secondary); color: white; padding: 60px; border-radius: 24px; text-align: center; margin: 80px 0; }
+        .form-card { background: white; padding: 30px; border-radius: 12px; max-width: 450px; margin: 2rem auto 0; color: var(--text-main); }
+        .form-group { margin-bottom: 1rem; text-align: left; }
+        input { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 6px; margin-top: 5px; }
+
+        footer { padding: 40px 0; border-top: 1px solid var(--border); color: var(--text-muted); text-align: center; }
+
+        @media (max-width: 768px) {
+            .btn-secondary { margin-left: 0; margin-top: 10px; width: 100%; }
+            .btn-primary { width: 100%; }
+            .dashboard-mockup { grid-template-columns: 1fr; }
+            .sidebar { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav">
+            <div class="logo">🔵 EduLam</div>
+            <a href="#leads" class="btn btn-primary" style="padding: 8px 16px;">Acceso Demo</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>La primera plataforma en Colombia que usa IA para gestionar tu SST</h1>
+            <p>EduLam automatiza la detección de riesgos laborales y genera informes de seguridad al instante con visión artificial.</p>
+            <a href="#leads" class="btn btn-primary">Solicitar acceso anticipado</a>
+            <a href="#" class="btn btn-secondary">Ver cómo funciona</a>
+
+            <div class="dashboard-mockup">
+                <div class="sidebar">
+                    <div style="height:10px; background:#cbd5e1; margin-bottom:15px; border-radius:4px;"></div>
+                    <div style="height:10px; background:#cbd5e1; margin-bottom:15px; border-radius:4px; width:60%;"></div>
+                </div>
+                <div class="main-content">
+                    <h4 style="margin-bottom:10px;">Análisis de Riesgos en Tiempo Real</h4>
+                    <div style="font-size: 0.8rem; color:green;">● 92% Cumplimiento de EPP</div>
+                    <div class="bar-chart">
+                        <div class="bar" style="height: 40%;"></div>
+                        <div class="bar" style="height: 70%;"></div>
+                        <div class="bar" style="height: 50%;"></div>
+                        <div class="bar" style="height: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="leads" class="container">
+        <div class="cta-box">
+            <h2>EduLam está llegando...</h2>
+            <p>Únete a la lista de espera para la beta exclusiva en Colombia.</p>
+            <div class="form-card">
+                <form id="waitlist">
+                    <div class="form-group">
+                        <label>Nombre</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Empresa</label>
+                        <input type="text" id="company" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Unirme a la lista</button>
+                </form>
+                <div id="msg" style="display:none; color: green; margin-top:15px; font-weight:bold;">¡Registro exitoso! Te contactaremos pronto.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 EduLam AI - Seguridad Inteligente para Colombia.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('waitlist').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.style.display = 'none';
+            document.getElementById('msg').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
